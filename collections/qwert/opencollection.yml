@@ -1,0 +1,49 @@
+opencollection: 1.0.0
+
+info:
+  name: qwert
+config:
+  proxy:
+    inherit: true
+    config:
+      protocol: http
+      hostname: ""
+      port: ""
+      auth:
+        username: ""
+        password: ""
+      bypassProxy: ""
+
+request:
+  headers:
+    - name: Content-Type
+      value: application/json
+  auth:
+    type: bearer
+    token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwidXNlcm5hbWUiOiJlbWlseXMiLCJlbWFpbCI6ImVtaWx5LmpvaG5zb25AeC5kdW1teWpzb24uY29tIiwiZmlyc3ROYW1lIjoiRW1pbHkiLCJsYXN0TmFtZSI6IkpvaG5zb24iLCJnZW5kZXIiOiJmZW1hbGUiLCJpbWFnZSI6Imh0dHBzOi8vZHVtbXlqc29uLmNvbS9pY29uL2VtaWx5cy8xMjgiLCJpYXQiOjE3NzMxNDE3NjEsImV4cCI6MTc3MzE0NTM2MX0.hyf79bEkt8E53lghoGmNrLrhmYbo4Exbit6SaZuaeXE
+  variables:
+    - name: pr
+      value: bar
+  actions:
+    - type: set-variable
+      phase: after-response
+      selector:
+        expression: res.status
+        method: jsonq
+      variable:
+        name: res
+        scope: runtime
+  scripts:
+    - type: before-request
+      code: console.log(req.getUrl())
+    - type: after-response
+      code: console.log(bru.getAllGlobalEnvVars())
+bundled: false
+extensions:
+  bruno:
+    ignore:
+      - node_modules
+      - .git
+    presets:
+      request:
+        type: http

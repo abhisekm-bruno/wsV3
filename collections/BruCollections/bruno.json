@@ -1,0 +1,9 @@
+{
+  "version": "1",
+  "name": "BruCollections",
+  "type": "collection",
+  "ignore": [
+    "node_modules",
+    ".git"
+  ]
+}

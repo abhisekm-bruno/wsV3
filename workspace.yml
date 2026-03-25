@@ -1,0 +1,28 @@
+opencollection: 1.0.0
+info:
+  name: "newWS"
+  type: workspace
+
+collections:
+  - name: "qwert"
+    path: "collections/qwert"
+  - name: "encodeCheck"
+    path: "collections/encodeCheck"
+  - name: "BruCollections"
+    path: "collections/BruCollections"
+  - name: "graphQL"
+    path: "collections/graphQL"
+  - name: "yamlCollectionSpace"
+    path: "collections/YamlCollectionRepo"
+  - name: "bruno-testbench"
+    path: "E:/BrunoEnterprise/bruno-enterprise-edition/packages/bruno-tests/collection"
+  - name: "Grpcbin"
+    path: "E:/BrunoLocal/bruno/tests/grpc/make-request/fixtures/collection"
+  - name: "colvar - 1"
+    path: "collections/colvar - 1"
+
+specs:
+
+docs: ''
+
+activeEnvironmentUid: 1ldla9q00000000000000

@@ -1,0 +1,22 @@
+info:
+  name: gql
+  type: graphql
+  seq: 1
+
+graphql:
+  method: POST
+  url: http://localhost:4000/graphql
+  body:
+    query: |
+      type Query { myQuery: Result! }
+      type Mutation {}
+      type Result {
+        success: Boolean!
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

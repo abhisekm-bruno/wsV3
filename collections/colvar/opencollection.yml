@@ -1,0 +1,23 @@
+opencollection: 1.0.0
+
+info:
+  name: colvar
+
+request:
+  variables:
+    - name: varString
+      value: orders11
+    - name: timeout
+      value: "300"
+    - name: count
+      value: "20"
+    - name: str
+      value: abhi
+    - name: strn
+      value: abhi23
+bundled: false
+extensions:
+  bruno:
+    ignore:
+      - node_modules
+      - .git

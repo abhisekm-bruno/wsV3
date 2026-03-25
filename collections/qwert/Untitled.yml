@@ -1,0 +1,44 @@
+info:
+  name: Untitled
+  type: http
+  seq: 1
+  tags:
+    - reg
+
+http:
+  method: POST
+  url: https://dummyjson.com/auth/login
+  headers:
+    - name: Content-Type
+      value: application/json
+  body:
+    type: json
+    data: |-
+      {
+        "username": "emilys",
+        "password": "emilyspass"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+
+docs: |-
+  Sat, 14 Mar 2026 07:31:41 GMT
+  /dummyjson.com/auth/loginGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwidXNlcm5hbWUiOiJlbWlseXMiLCJlbWFpbCI6ImVtaWx5LmpvaG5zb25AeC5kdW1teWpzb24uY29tIiwiZmlyc3ROYW1lIjoiRW1pbHkiLCJsYXN0TmFtZSI6IkpvaG5zb24iLCJnZW5kZXIiOiJmZW1hbGUiLCJpbWFnZSI6Imh0dHBzOi8vZHVtbXlqc29uLmNvbS9pY29uL2VtaWx5cy8xMjgiLCJpYXQiOjE3NzMxNDE3NjEsImV4cCI6MTc3MzE0NTM2MX0.hyf79bEkt8E53lghoGmNrLrhmYbo4Exbit6SaZuaeXE
+  14 Mar 2026 07:31:41 GMT
+  < content-type:application/json; charset=utf-8
+  < transfer-encoding:chunked
+  < connection:keep-alive
+  cessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwidXNlcm5hbWUiOiJlbWlseXMiLCJlbWFpbCI6ImVtaWx5LmpvaG5zb25AeC5kdW1teWpzb24uY29tIiwiZmlyc3ROYW1lIjoiRW1pbHkiLCJsYXN0TmFtZSI6IkpvaG5zb24iLCJnZW5kZXIiOiJmZW1hbGUiLCJpbWFnZSI6Imh0dHBzOi8vZHVtbXlqc29uLmNvbS9pY29uL2VtaWx5cy8xMjgiLCJpYXQiOjE3NzM0NzM1MDEsImV4cCI6MTc3MzQ3NzEwMX0.S1DpLi8h-BMh5yHgMXJDcp2fTVT9jYy8LJ9ms_BTyPo; Max-Age=3600; Path=/; Expires=Sat, 14 Mar 2026 08:31:41 GMT; HttpOnly; Secure,refreshToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwidXNlcm5hbWUiOiJlbWlseXMiLCJlbWFpbCI6ImVtaWx5LmpvaG5zb25AeC5kdW1teWpzb24uY29tIiwiZmlyc3ROYW1lIjoiRW1pbHkiLCJsYXN0TmFtZSI6IkpvaG5zb24iLCJnZW5kZXIiOiJmZW1hbGUiLCJpbWFnZSI6Imh0dHBzOi8vZHVtbXlqc29uLmNvbS9pY29uL2VtaWx5cy8xMjgiLCJpYXQiOjE3NzM0NzM1MDEsImV4cCI6MTc3NjA2NTUwMX0.k2V3JNsYhnU-WaTvSqByA36XLo86U-BgZcKlLtfZaz8; Max-Age=3600; Path=/; Expires=Sat, 14 Mar 2026 08:31:41 GMT; HttpOnly; Secur
+
+
+  "emilys",
+    "email": "emily.johnson@x.dummyjson.com",
+    "firstName": "Emily",
+    "lastName": "Johnson",
+    "gender": "female",
+    "image": "https://dummyjson.

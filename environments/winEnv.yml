@@ -1,0 +1,8 @@
+name: winEnv
+variables:
+  - name: url
+    value: google.com
+  - secret: true
+    name: MASKED
+  - name: asduahiudad
+    value: qwert
